@@ -1,3 +1,11 @@
+## Installation Guide ##
+- 1 Download and install [Lukkit](http://dev.bukkit.org/bukkit-plugins/lualukkit/files/12-lukkit-v1-0-alpha5b/). (Compatible with all versions 1.7 and onwards)
+- 2 Download and install either the [Bukkit](http://dev.bukkit.org/bukkit-plugins/permissionsex/) or [Spigot](https://hub.spigotmc.org/jenkins/job/PermissionsEx/) version of PermissionsEx. This plugin is not yet compatible with other permissions plugins.
+3. Download the file Duty.zip from the Releases page
+4. Move the compressed folder into the directory `/plugins/Lukkit`
+5. Decompress the folder, and type `/lukkit reload` in the console. 
+6. Edit the file `/plugins/Lukkit/Duty/config.yml` to customise the plugin
+
 ## User Commands ##
 * Items in {curly} brackets are required.
 * Items in [square] brackets are optional.
